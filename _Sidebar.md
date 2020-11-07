@@ -1,3 +1,5 @@
+[Home](https://github.com/SirPlease/L4D2-Competitive-Rework/wiki)
+
 ### General:
 
 * [What is Competitive L4D2?](https://github.com/SirPlease/L4D2-Competitive-Rework/wiki/What-is-Competitive-L4D2%3F)
