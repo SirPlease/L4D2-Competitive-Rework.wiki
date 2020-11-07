@@ -1,4 +1,4 @@
-# What is Competitive L4D2?
+## What is Competitive L4D2?
 
 Competitive Left 4 Dead 2 is basically modded versus with a strong focus on balance between survivors/infected gameplay as well as bug/exploit fixes.  
 These mods come in their very own configurations, or as we call them: `matchmodes`  
