@@ -18,6 +18,8 @@ These changes come in various ways, namely:
 > - Modification of Water Slowdown, it will no longer affect Survivors if a Tank is spawned.
 > - Modified Scoring System (I will come back to this later as it needs an in-depth explanation)
 > - Both Teams find items on the same location, as well as have the Tank/Witch spawn at the same location.
+> - Ready-up System: All players have to ready-up before the games goes live.
+> - Pause System: Players are able to pause by typing !pause.
   
 These modifications come in forms of "configs" and there are quite a few different ones, they all differentiate from each other and not everything listed will be exactly the same in each config and might either have different settings or be completely removed/vanilla.
 
