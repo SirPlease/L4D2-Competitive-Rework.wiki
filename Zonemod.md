@@ -65,8 +65,8 @@ Scoring is now determined by multiple factors, rather than just distance and a t
   * Melees do **350** damage to Chargers and can't full level them anymore.
 
 ### Infected
-**Common Infected:**
+* **Common Infected:**
   * Uncommon Infected have been removed. (Clown, Riotcop, Mudmen, etc.)
-**Witch:**
+* **Witch:**
   * The witch has been removed.
      * This has been done because she's simply far too buggy in terms of pathing and targeting (increased issues due to changes to tickrate and `nb_update_frequency` which is needed to keep everything smooth for players that use low `cl_interp`.
