@@ -12,6 +12,10 @@ Contributions are often made by other developers in the community, which come in
 Zonemod has plenty of features and changes that drastically alter gameplay, with the aim of making the game much harder on survivors, but not impossible.   
 We'll be going over these down below.
 
+### General Features/Changes
+* Survivors are able to fire their guns while on ladders.
+* Survivors can reload their weapons on ladders, except for the shotgun.
+
 ### Scoring System
 Scoring is now determined by multiple factors, rather than just distance and a tiebreaker.  
 **Protip:** Make use of the `!mapinfo` command in chat, or simply bind `sm_mapinfo` to a key.  
@@ -59,3 +63,10 @@ Scoring is now determined by multiple factors, rather than just distance and a t
 * Melee Weapon changes:
   * Melees do **210** damage to Tank per swing (Vanilla: **300**)
   * Melees do **350** damage to Chargers and can't full level them anymore.
+
+### Infected
+**Common Infected:**
+  * Uncommon Infected have been removed. (Clown, Riotcop, Mudmen, etc.)
+**Witch:**
+  * The witch has been removed.
+     * This has been done because she's simply far too buggy in terms of pathing and targeting (increased issues due to changes to tickrate and `nb_update_frequency` which is needed to keep everything smooth for players that use low `cl_interp`.
