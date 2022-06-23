@@ -8,6 +8,6 @@
 * ### Matchmodes
   * Promod Elite
   * Equilibrium
-  * Zonemod
+  * [Zonemod](https://github.com/SirPlease/L4D2-Competitive-Rework/wiki/Zonemod)
   * Nextmod
   * Apex
