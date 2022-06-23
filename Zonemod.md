@@ -13,8 +13,17 @@ Zonemod has plenty of features and changes that drastically alter gameplay, with
 We'll be going over these down below.
 
 ### General Features/Changes
-* Survivors are able to fire their guns while on ladders.
-* Survivors can reload their weapons on ladders, except for the shotgun.
+* Anti-Bait system.
+  * If Survivors fail to progress (distance) for 15 seconds while all infected have spawns, a horde timer will appear that will call a horde spawn upon the Survivors if it runs all the way down.
+* Anti-Rush system.
+  * Distance is frozen while a player-controlled Tank is alive, in order to prevent rushing for points on Tanks for an "easy win". 
+    * Survivors making it to the saferoom or the Tank passing to AI (or dying) will unfreeze the points.
+* MVP System, allowing players some insight into their performance (Damage done to SI, Common Infected, Tank, and Friendly Fire)
+* Ready-up System, allowing players to fully get ready.
+  * You can simply press F1/F2, whatever your default Yes/No vote buttons are to toggle your ready status, or type `!ready`/`!unready` in chat.
+* Pause System, allowing players to pause the game for emergencies.
+  * Both teams will need to have at least one person use `!ready` to unpause the game.
+  * There's also an **Autopause** feature in place, which will trigger when a player crashes.
 
 ### Scoring System
 Scoring is now determined by multiple factors, rather than just distance and a tiebreaker.  
@@ -32,7 +41,7 @@ Scoring is now determined by multiple factors, rather than just distance and a t
   * Bonus per Pill is 15, 20, 25, 30, 35, 40 (Based on Map Distance, 15 being for 300, 20 for 400, etc.)
 
 ### Weapons/Items
-* Tier 2 Weapons are removed, leaving just the uzis and shotguns in play.
+* Tier 2 Weapons are removed, leaving just the uzis, shotguns, pistols, deagle and melee weapons in play.
   * Pump Shotgun changes:
     * **16** Pellets per shot, with **17** damage each (Vanilla: **10** Pellets, **25** damage)
     * Scatterpitch **3**, Scatteryaw **5** (Vanilla: Scatterpitch **5, Scatteryaw **7.5**)
@@ -51,6 +60,9 @@ Scoring is now determined by multiple factors, rather than just distance and a t
     * Maximum spread while moving set to **2.6** (Vanilla: **3**)
     * Damage dropoff coefficient set to **0.81** (Vanilla: **0.84**)
     * Reload speed set to **1.92s** (Vanilla: **2.24s**)
+  * Melee Weapon changes:
+    * Melees do **210** damage to Tank per swing (Vanilla: **300**)
+    * Melees do **350** damage to Chargers and can't full level them anymore.
 * Uzis are limited to 3. (Counts both Uzi and Silenced SMG)
 * Shotguns are limited to 3. (Counts both Pump and Chrome Shotguns)
 * Deagle/Magnum is limited to 1.
@@ -60,13 +72,48 @@ Scoring is now determined by multiple factors, rather than just distance and a t
 * There are a maximum of **2** Pain Pills spawns per map.
 * Pain Pills now apply temporary health overtime instead of instantly. (2HP every 0.1s for 2.5s)
 * Adrenaline has been removed.
-* Melee Weapon changes:
-  * Melees do **210** damage to Tank per swing (Vanilla: **300**)
-  * Melees do **350** damage to Chargers and can't full level them anymore.
+
+### Survivors
+* Survivors are able to fire their guns while on ladders.
+* Survivors can reload their weapons on ladders, except for the shotgun.
 
 ### Infected
+* **General:**
+  * Quadcaps are possible.
+  * Infected are no longer slowed down when being shot.
+  * The Special Infected spawn rotation is static, meaning it can be predicted fully.
+    * All Special Infected are numbered:
+      * 1: Smoker.
+      * 2: Boomer.
+      * 3: Hunter.
+      * 4: Spitter.
+      * 5: Jockey.
+      * 6: Charger.
+    * You will have 4 of these spawns randomly selected on round start, the other two are setup in the "queue" in numerical order.
+    * When a special infected dies, it gets added at the end of the queue, meaning that you can fully predict which special infected to expect next, if you have kept track of the order the special infected died in.
+
 * **Common Infected:**
   * Uncommon Infected have been removed. (Clown, Riotcop, Mudmen, etc.)
+  * Random Hordes have been removed. (Vanilla: Every **90s~180s**)
+  * Set horde per biled Survivor to **15** (Vanilla: Random between **10~30**)
+  * Event Hordes (ie. Parish, Map 2 alarm) will come to a halt when a Tank is up, if Survivors continue pushing forward, the horde will resume.
+
 * **Witch:**
   * The witch has been removed.
      * This has been done because she's simply far too buggy in terms of pathing and targeting (increased issues due to changes to tickrate and `nb_update_frequency` which is needed to keep everything smooth for players that use low `cl_interp`.
+
+* **Tanks:**
+  * The Tank will spawn on **every** map and will be randomly chosen between **20%** and **85%** distance.
+    * Some maps have pre-determined tank spawns (ie. Sacrifice, Map 1).
+    * Some maps have certain Tank spawn ranges banned as they are simply unbalanced.
+  * Tank will still lose frustration even though the Survivors are in the saferoom.
+  * Tank selection is no longer "random" in the way that it will select one player for every map, nobody gets to play multiple tanks unless a 5th map is played.
+  * Tank is no longer passed to another player after the first pass ends, instead it will refresh the frustration.
+    * If frustration drops to 0% again, it will pass to AI.
+  * Tank is not slowed down by the Water.
+  * Tank speed is set to **205** (Vanilla: **210**)
+  * Tank player will see a red flash if they're being hit by a melee to indicate that they're (likely) being hit by someone in their back.
+  * Tank player can decide what type of rock to throw.
+    * Shove: 1-Handed Overhand Rock.
+    * Use: Underhand Rock.
+    * Reload: 2-Handed Overhand Rock.
