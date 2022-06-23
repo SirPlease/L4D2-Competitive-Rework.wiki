@@ -80,6 +80,7 @@ Scoring is now determined by multiple factors, rather than just distance and a t
 ### Infected
 * **General:**
   * Quadcaps are possible.
+  * Spawn Timers are set to **17s**. (Vanilla: Random between **20s**~**30s**)
   * Infected are no longer slowed down when being shot.
   * The Special Infected spawn rotation is static, meaning it can be predicted fully.
     * All Special Infected are numbered:
@@ -117,3 +118,25 @@ Scoring is now determined by multiple factors, rather than just distance and a t
     * Shove: 1-Handed Overhand Rock.
     * Use: Underhand Rock.
     * Reload: 2-Handed Overhand Rock.
+
+* **Charger:**
+  * Damage per punch set to **7**. (Vanilla: **10**)
+  * Damage per slam on incapacitated Survivors set to **30**. (Vanilla: **15**)
+
+* **Jockey:**
+  * Damage while riding has been set to **1** every **0.25s**. (Vanilla: **4** every **1s**)
+  * Jockeys can't be resisted by Survivors.
+  * Jockeys have their ability cooldown set to **12s** after ledgehanging a Survivor. (Vanilla: **6s**)
+
+* **Spitter:**
+  * Spit damage does **2** damage per tick and has a maximum of **28** ticks lifetime. (Vanilla: Slowly ramps up from **0** to **5** the longer the spit puddle is active)
+  * Spitter cooldown has been set to **16s**. (Vanilla: **20**)
+  * Spitter is disabled while the Tank is alive, meaning it won't give you a spitter during Tank.
+  * Certain areas spit will do no damage in as it would be far too overpowered (ie. Elevators)
+
+* **Hunter**
+  * Hunter will no longer have their pounce interrupted when being shot while pouncing between walls.
+  * Hunters can not be shoved while they're leaping (deadstops).
+
+* **Smoker**
+  * Smoker pull damage set to **1** every **0.33s** (Vanilla: **3** every **1s**)
