@@ -14,7 +14,8 @@ We'll be going over these down below.
 
 ### Scoring System
 Scoring is now determined by multiple factors, rather than just distance and a tiebreaker.  
-**Protip:** A quick way to find out the total score for a chapter would be to use the `!mapinfo` command in chat, or simply bind `sm_mapinfo` to a key.
+**Protip:** Make use of the `!mapinfo` command in chat, or simply bind `sm_mapinfo` to a key.  
+
 * Map Distance.
 * (Health Bonus + Damage Bonus) x Survivor Multiplier.
   * Health Bonus is a bonus pool that is **75%** of (Map Distance x 2).
@@ -46,8 +47,15 @@ Scoring is now determined by multiple factors, rather than just distance and a t
     * Maximum spread while moving set to **2.6** (Vanilla: **3**)
     * Damage dropoff coefficient set to **0.81** (Vanilla: **0.84**)
     * Reload speed set to **1.92s** (Vanilla: **2.24s**)
+* Uzis are limited to 3. (Counts both Uzi and Silenced SMG)
+* Shotguns are limited to 3. (Counts both Pump and Chrome Shotguns)
+* Deagle/Magnum is limited to 1.
 * All throwable items have been removed (Pipe bombs, molotovs, bile bombs)
 * All gascans and propane tanks removed.
 * Healthkits have been removed, Survivors receive pills after the round goes live.
 * There are a maximum of **2** Pain Pills spawns per map.
+* Pain Pills now apply temporary health overtime instead of instantly. (2HP every 0.1s for 2.5s)
 * Adrenaline has been removed.
+* Melee Weapon changes:
+  * Melees do **210** damage to Tank per swing (Vanilla: **300**)
+  * Melees do **350** damage to Chargers and can't full level them anymore.
