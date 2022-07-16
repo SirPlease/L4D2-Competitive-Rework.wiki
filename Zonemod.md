@@ -108,6 +108,7 @@ Scoring is now determined by multiple factors, rather than just distance and a t
     * Some maps have pre-determined tank spawns (ie. Sacrifice, Map 1).
     * Some maps have certain Tank spawn ranges banned as they are simply unbalanced.
   * Tank will still lose frustration even though the Survivors are in the saferoom.
+  * Tank has an increased grace period of **30s**, meaning he will not lose rage for 30 seconds after he has spawned (Vanilla: **10s**)
   * Tank selection is no longer "random" in the way that it will select one player for every map, nobody gets to play multiple tanks unless a 5th map is played.
   * Tank is no longer passed to another player after the first pass ends, instead it will refresh the frustration.
     * If frustration drops to 0% again, it will pass to AI.
