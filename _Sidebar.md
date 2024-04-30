@@ -11,3 +11,6 @@
   * [Zonemod](https://github.com/SirPlease/L4D2-Competitive-Rework/wiki/Zonemod)
   * Nextmod
   * Apex
+* ### Commands
+  * Player Commands
+  * Admin Commands
