@@ -27,9 +27,26 @@ This page only exists to show the available commands that exist in a typical L4D
 
 | Command(s) | Description | Arguments | Default Behavior | Example
 | --- | --- | --- | --- | --- |
-| `sm_match` | Start a vote to load a matchmode available on the server | **Optional:** `name of config` | Open up the matchmode menu for you to pick a matchmode to load | `sm_match zonemod`
-| `sm_chmatch` | Start a vote to load a different matchmode than the currently loaded one | `name of config` |  | `sm_chmatch zonemod`
+| `sm_match` | Start a vote to load a matchmode available on the server | **Optional:** `<name of config>` | Open up the matchmode menu for you to pick a matchmode to load | `sm_match zonemod`
+| `sm_chmatch` | Start a vote to load a different matchmode than the currently loaded one | `<name of config>` |  | `sm_chmatch zonemod`
 | `sm_rmatch` | Start a vote to unload the currently loaded matchmode | | |
+
+* **slots_vote.smx**
+
+| Command(s) | Description | Arguments | Example
+| --- | --- | --- | --- |
+| `sm_slots` | Start a vote to limit slots available on the server | `<amount of slots>` | `slots 8` |
+
+| Command(s) | Description | Arguments | Example
+| --- | --- | --- | --- |
+| `sm_setscores` | Start a vote to set scores for both teams | `<survivor score> <infected score>` | `sm_setscores 500 250` |
+
+* **caster_system.smx**
+
+| Command(s) | Description |
+| --- | --- |
+| `sm_cast` | Register yourself as a caster, which allows you to use addons after reconnecting, but you're limited to the spectating team. |
+| `sm_uncast`, `sm_notcasting` | Remove yourself as caster, after reconnecting you're able to join a non-spectating team again. |
 
 * **optional/readyup.smx**
 
@@ -45,11 +62,26 @@ This page only exists to show the available commands that exist in a typical L4D
 | --- | --- |
 | `sm_spectate`, `sm_spec`, `sm_s` | Switch to the spectating team |
 
+* **optional/lerpmonitor.smx**
+
+| Command(s) | Description | 
+| --- | --- |
+| `sm_lerps` | View a list of every player's cl_interp value. |
+
+* **optional/pause.smx**
+
+| Command(s) | Description | 
+| --- | --- |
+| `sm_pause` | Pauses the game |
+| `sm_unpause`, `sm_ready` | Marks your team as ready to unpause the game. |
+| `sm_unready` | Marks your team as unready to unpause the game. |
+| `sm_toggleready` | Toggles your team's ready to unpause status |
+
 * **optional/l4d2_ghost_warp.smx**
 
 | Command(s) | Description | Arguments | Default Behavior | Example
 | --- | --- | --- | --- | --- |
-| `sm_warp`, `sm_warpto`, `sm_warptosurvivor` | As an infected ghost warp to a specific survivor or depending on their distance | **Optional:** `survivor name` **OR** `1-4` | Warp to a random survivor | `sm_warpto ellis` **OR** `sm_warpto 1` |
+| `sm_warp`, `sm_warpto`, `sm_warptosurvivor` | As an infected ghost warp to a specific survivor or depending on their distance | **Optional:** `<survivor name>` **OR** `<1-4>` | Warp to a random survivor | `sm_warpto ellis` **OR** `sm_warpto 1` |
 
 * **optional/current.smx**
 
@@ -67,5 +99,17 @@ This page only exists to show the available commands that exist in a typical L4D
 
 | Command(s) | Description | Arguments | Example
 | --- | --- | --- | --- |
-| `sm_bossvote`, `sm_voteboss` | Vote for a different spawning point for Boss spawns (during readyup phase) | `tank %` `witch %` | `sm_bossvote 50 30` |
+| `sm_bossvote`, `sm_voteboss` | Vote for a different spawning point for Boss spawns (during readyup phase) | `<tank %>` `<witch %>` | `sm_bossvote 50 30` |
 
+* **optional/l4d2_scoremod**
+
+| Command(s) | Description |
+| --- | --- |
+| `sm_health` | Shows the current Health Bonus remaining as well as the maximum bonus and custom map distance (if applicable) |
+
+* **optional/l4d2_hybrid_scoremod**
+
+| Command(s) | Description | Arguments | Example
+| --- | --- | --- | --- |
+| `sm_health`, `sm_damage`, `sm_bonus` | Shows the current Health and Damage Bonus remaining, as well as the maximum. | **Optional:** `full`, `lite` | `sm_health full` |
+| `sm_mapinfo` | Shows the maximum scoring for the map in each category (Health Bonus, Damage Bonus, Pill Bonus) as well as the map distance |
