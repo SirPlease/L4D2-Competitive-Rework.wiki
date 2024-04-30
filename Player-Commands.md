@@ -35,7 +35,7 @@ This page only exists to show the available commands that exist in a typical L4D
 
 | Command(s) | Description | Arguments | Example
 | --- | --- | --- | --- |
-| `sm_slots` | Start a vote to limit slots available on the server | `<amount of slots>` | `slots 8` |
+| `sm_slots` | Start a vote to limit slots available on the server | `<amount of slots>` | `sm_slots 8` |
 
 | Command(s) | Description | Arguments | Example
 | --- | --- | --- | --- |
