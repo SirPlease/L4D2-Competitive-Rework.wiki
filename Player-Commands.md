@@ -27,9 +27,21 @@ This page only exists to show the available commands that exist in a typical L4D
 
 | Command(s) | Description | 
 | --- | --- |
-| `sm_ready`, `sm_r` | Sets the player status as **ready** |
-| `sm_unready` | Sets the player status as **unready** |
-| `sm_toggleready` | Switch between ready and unready depending on current state |
+| `sm_ready`, `sm_r` | Sets your readyup status as **ready** |
+| `sm_unready` | Sets your readyup status as **unready** |
+| `sm_toggleready` | Switch between ready and unready depending on your current readyup status |
+
+* **optional/playermanagement.smx**
+
+| Command(s) | Description | 
+| --- | --- |
+| `sm_spectate`, `sm_spec`, `sm_s` | Switch to the spectating team |
+
+* **optional/l4d2_ghost_warp.smx**
+
+| Command(s) | Description | Arguments | Example
+| --- | --- | --- | --- |
+| `sm_warp`, `sm_warpto`, `sm_warptosurvivor` | As an infected ghost warp to a specific survivor or depending on their distance | `survivor name` **OR** `1-4` | `sm_warpto ellis` **OR** `sm_warpto 1` |
 
 * **optional/current.smx**
 
@@ -42,3 +54,10 @@ This page only exists to show the available commands that exist in a typical L4D
 | Command(s) | Description |
 | --- | --- |
 | `sm_boss`, `sm_tank`, `sm_witch` | Shows the current survivor progress through the map as well as at where the **Boss** infected will spawn.
+
+* **optional/l4d_boss_vote**
+
+| Command(s) | Description | Arguments | Example
+| --- | --- | --- | --- |
+| `sm_bossvote`, `sm_voteboss` | Vote for a different spawning point for Boss spawns (during readyup phase) | `tank %` `witch %` | `sm_bossvote 50 30` |
+
