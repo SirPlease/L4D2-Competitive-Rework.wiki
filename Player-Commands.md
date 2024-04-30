@@ -23,6 +23,14 @@ This page only exists to show the available commands that exist in a typical L4D
 
 ## All Player Commands
 
+* **match_vote.smx**
+
+| Command(s) | Description | Arguments | Default Behavior | Example
+| --- | --- | --- | --- | --- |
+| `sm_match` | Start a vote to load a matchmode available on the server | **Optional:** `name of config` | Open up the matchmode menu for you to pick a matchmode to load | `sm_match zonemod`
+| `sm_chmatch` | Start a vote to load a different matchmode than the currently loaded one | `name of config` |  | `sm_chmatch zonemod`
+| `sm_rmatch` | Start a vote to unload the currently loaded matchmode | | |
+
 * **optional/readyup.smx**
 
 | Command(s) | Description | 
@@ -39,9 +47,9 @@ This page only exists to show the available commands that exist in a typical L4D
 
 * **optional/l4d2_ghost_warp.smx**
 
-| Command(s) | Description | Arguments | Example
-| --- | --- | --- | --- |
-| `sm_warp`, `sm_warpto`, `sm_warptosurvivor` | As an infected ghost warp to a specific survivor or depending on their distance | `survivor name` **OR** `1-4` | `sm_warpto ellis` **OR** `sm_warpto 1` |
+| Command(s) | Description | Arguments | Default Behavior | Example
+| --- | --- | --- | --- | --- |
+| `sm_warp`, `sm_warpto`, `sm_warptosurvivor` | As an infected ghost warp to a specific survivor or depending on their distance | **Optional:** `survivor name` **OR** `1-4` | Warp to a random survivor | `sm_warpto ellis` **OR** `sm_warpto 1` |
 
 * **optional/current.smx**
 
