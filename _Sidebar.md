@@ -12,5 +12,5 @@
   * Nextmod
   * Apex
 * ### Commands
-  * Player Commands
+  * [Player Commands](https://github.com/SirPlease/L4D2-Competitive-Rework/wiki/Player-Commands)
   * Admin Commands
